@@ -1,0 +1,115 @@
+[
+    {
+        "id": 1,
+        "question": "What do you enjoy doing in your free time?",
+        "options": [
+            {
+                "text": "Solving puzzles or fixing things",
+                "tags": [
+                    "tech",
+                    "logic",
+                    "building"
+                ]
+            },
+            {
+                "text": "Helping friends with their problems",
+                "tags": [
+                    "people",
+                    "care",
+                    "medical"
+                ]
+            },
+            {
+                "text": "Drawing, painting, or creating content",
+                "tags": [
+                    "creative",
+                    "art",
+                    "design"
+                ]
+            },
+            {
+                "text": "Managing money or planning events",
+                "tags": [
+                    "finance",
+                    "business",
+                    "money"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Which school subject do you like the most?",
+        "options": [
+            {
+                "text": "Mathematics or Physics",
+                "tags": [
+                    "logic",
+                    "tech",
+                    "building"
+                ]
+            },
+            {
+                "text": "Biology",
+                "tags": [
+                    "medical",
+                    "biology",
+                    "care"
+                ]
+            },
+            {
+                "text": "English, History, or Arts",
+                "tags": [
+                    "people",
+                    "creative",
+                    "research"
+                ]
+            },
+            {
+                "text": "Economics or Accounts",
+                "tags": [
+                    "finance",
+                    "money",
+                    "business"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "question": "What kind of work environment sounds best?",
+        "options": [
+            {
+                "text": "Working in a lab or wth technology",
+                "tags": [
+                    "tech",
+                    "building",
+                    "research"
+                ]
+            },
+            {
+                "text": "Working in a hospital or clinic",
+                "tags": [
+                    "medical",
+                    "care"
+                ]
+            },
+            {
+                "text": "Working in a creative studio",
+                "tags": [
+                    "creative",
+                    "design",
+                    "art"
+                ]
+            },
+            {
+                "text": "Working in a corporate office",
+                "tags": [
+                    "finance",
+                    "business",
+                    "money"
+                ]
+            }
+        ]
+    }
+]

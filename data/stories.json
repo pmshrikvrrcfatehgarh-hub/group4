@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Dr. Anjali Rao",
+        "role": "Pediatrician",
+        "image": "assets/anjali.jpg",
+        "story": "Growing up in a village, I didn't know how to become a doctor. I focused on Biology in Class 11, cleared NEET, and now I help children stay healthy.",
+        "quote": "Dream big, but start with the next step."
+    },
+    {
+        "id": 2,
+        "name": "Rahul Sharma",
+        "role": "Software Engineer",
+        "image": "assets/rahul.jpg",
+        "story": "I loved playing video games. My teacher told me I could build them too. I took PCM and learned coding online. Now I work at a top tech company.",
+        "quote": "Turn your hobby into your career."
+    },
+    {
+        "id": 3,
+        "name": "Priya Malik",
+        "role": "Graphic Designer",
+        "image": "assets/priya.jpg",
+        "story": "I wasn't good at Math, but I loved drawing. Everyone said Arts has no future. I proved them wrong by becoming a top designer.",
+        "quote": "Your creativity is your superpower."
+    }
+]

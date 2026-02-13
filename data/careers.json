@@ -1,0 +1,68 @@
+[
+  {
+    "id": "science-engineering",
+    "title": "Engineering (B.Tech/B.E)",
+    "stream": "Science",
+    "description": "Design, build, and maintain complex systems, from software to bridges.",
+    "eligibility": "Class 12 with PCM (Physics, Chemistry, Maths)",
+    "skills": ["Problem Solving", "Mathematics", "Logical Thinking"],
+    "pathway": ["Class 10", "Class 12 (Science PCM)", "Entrance Exam (JEE/State)", "B.Tech Degree"],
+    "next_steps": "Prepare for JEE or State level engineering entrance exams.",
+    "tags": ["tech", "building", "logic"]
+  },
+  {
+    "id": "science-medicine",
+    "title": "Medicine (MBBS)",
+    "stream": "Science",
+    "description": "Diagnose and treat illnesses to help people live healthier lives.",
+    "eligibility": "Class 12 with PCB (Physics, Chemistry, Biology)",
+    "skills": ["Empathy", "Biology", "Patience", "Detail-oriented"],
+    "pathway": ["Class 10", "Class 12 (Science PCB)", "NEET Exam", "MBBS Degree"],
+    "next_steps": "Focus on Biology and Chemistry. Prepare for NEET.",
+    "tags": ["medical", "care", "biology"]
+  },
+  {
+    "id": "commerce-ca",
+    "title": "Chartered Accountancy (CA)",
+    "stream": "Commerce",
+    "description": "Expert in accounting, auditing, and taxation.",
+    "eligibility": "Class 12 (Any stream, Commerce preferred)",
+    "skills": ["Numbers", "Accounting", "Analysis", "Law"],
+    "pathway": ["Class 10", "Class 12", "CA Foundation", "CA Intermediate", "Articleship", "CA Final"],
+    "next_steps": "Register for CA Foundation after Class 12.",
+    "tags": ["finance", "money", "business"]
+  },
+  {
+    "id": "arts-psychology",
+    "title": "Psychology",
+    "stream": "Arts",
+    "description": "Study human behavior and mental processes.",
+    "eligibility": "Class 12 (Any stream)",
+    "skills": ["Observation", "Communication", "Empathy", "Research"],
+    "pathway": ["Class 10", "Class 12", "BA/B.Sc Psychology", "MA/M.Sc Psychology"],
+    "next_steps": "Read about human behavior. Look for BA Psychology colleges.",
+    "tags": ["people", "mind", "research"]
+  },
+  {
+    "id": "vocational-graphic-design",
+    "title": "Graphic Design",
+    "stream": "Vocational",
+    "description": "Create visual concepts to communicate ideas that inspire and inform.",
+    "eligibility": "Class 12 (Any stream) or Diploma after Class 10",
+    "skills": ["Creativity", "Visual Eye", "Software Tools (Photoshop/Illustrator)"],
+    "pathway": ["Class 10", "Diploma in Design OR Class 12 -> B.Des"],
+    "next_steps": "Start building a portfolio. Learn design software.",
+    "tags": ["creative", "design", "art"]
+  },
+  {
+    "id": "gov-defense",
+    "title": "National Defense (NDA)",
+    "stream": "Government",
+    "description": "Serve the nation in Army, Navy, or Air Force.",
+    "eligibility": "Class 12 (PCM for Air Force/Navy, Any for Army)",
+    "skills": ["Physical Fitness", "Discipline", "Leadership"],
+    "pathway": ["Class 10", "Class 12", "NDA Exam", "SSB Interview", "Training"],
+    "next_steps": "Maintain physical fitness. Prepare for NDA written exam.",
+    "tags": ["service", "action", "leadership"]
+  }
+]
